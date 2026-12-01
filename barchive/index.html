@@ -21,9 +21,23 @@
   <link rel="icon" href="/assets/site/barchive-icon.jpg" type="image/jpeg">
   <link rel="apple-touch-icon" href="/assets/site/barchive-icon.jpg">
   <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .site-header { background: #fff; border-bottom: 1px solid #dfe3e9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .site-header-in { max-width: 1040px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; }
+    .site-header a { color: #55606f; font-size: 16px; text-underline-offset: 3px; }
+    .site-header .site-home { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 17px; font-weight: 700; color: #10151f; text-decoration: none; }
+    .site-home img { width: 32px; height: 32px; border-radius: 8px; }
+    .site-header nav a { display: inline-block; padding: 10px 0; margin-right: 18px; }
+    .site-header nav a:last-child { margin-right: 0; }
+    .site-header a:focus-visible { outline: 3px solid #10151f; outline-offset: 3px; border-radius: 6px; }
+  </style>
 </head>
 
 <body>
+  <header class="site-header"><div class="site-header-in">
+    <a class="site-home" href="/"><img src="/assets/site/barchive-icon.jpg" alt="" width="32" height="32">Barchive Social: all apps</a>
+    <nav aria-label="Barchive Social"><a href="mailto:john@barchivesocial.com?subject=Barchive%20Social%20Support"><strong>Support</strong></a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../safety.html">Safety</a></nav>
+  </div></header>
   <div class="container">
     <div class="top-section">
 
