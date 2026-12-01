@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6L5289W3RX.com.russo.upward"],
+        "components": [{ "/": "/upward/go/*" }]
+      }
+    ]
+  }
+}

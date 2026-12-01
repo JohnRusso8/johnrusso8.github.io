@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.russo.upward",
+      "sha256_cert_fingerprints": [
+        "95:18:8B:A0:79:67:27:89:15:8B:C8:DE:32:6D:05:52:5A:08:90:A0:82:21:74:2D:E1:E9:91:3C:D3:B7:69:F7",
+        "50:E2:75:74:A5:07:60:23:9D:66:2B:76:C2:8A:29:18:9B:9C:AA:D6:1A:27:69:0E:6B:58:18:7C:81:D8:FB:30",
+        "3A:F5:A3:A9:4E:5D:C6:44:E1:6D:58:5A:14:88:8F:1D:16:41:59:47:FF:75:A0:9C:01:34:16:FD:99:01:EE:BC",
+        "A3:06:29:5A:A0:54:B3:3E:F4:47:00:F5:C7:C9:30:30:5D:BD:B3:22:5B:06:FC:CB:C0:C7:8F:60:AB:98:87:07"
+      ]
+    }
+  }
+]
